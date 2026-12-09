@@ -1,4 +1,4 @@
 {
-  "payload": "{\"devices\":[{\"enabled\":true,\"exp\":\"2099-12-31\",\"hwid\":\"FA1D-72E6-C659\",\"max_intersections\":100,\"name\":\"SIM\"}],\"note\":\"پنل مجوز B30 — مدیریت آنلاین\",\"updated\":\"2026-12-09T20:04:04.090Z\"}",
-  "sig": "Aaxgs4GiO265tziWu4mkc8b6vvIbcOUt5FiEvdaeSRfpsz6B8yX72AxiOa+DjGkIqyuLR+G8xdZTdnnG0Ijdkzd2u2T3ZBPSHuQ3tCZSXyETfQzgn0+BNT/Uvvm+0uQ4FwqPLJmlocgRD7d313RHd4eIIrSmH/78Z77CDt0F2gXXrpWCS0nF9lmdqRVX5xE0b5SwnKP7eRVos2v/p+Cwewv38mM8v6cIbdl8Iq/QapNbzmBeoVbZJSPjl8tHf8odYhrBO8AQphY9cxCEc1m7OKKf/p+m/1HRHS8WCOkK1fftUjMTiBPHonVw4uJy+bRSgwKcwyYUv7EmUBPXzgIZMQ=="
+  "payload": "{\"devices\":[{\"enabled\":true,\"exp\":\"2099-12-31\",\"hwid\":\"FA1D-72E6-C659\",\"max_intersections\":100,\"name\":\"SIM\"}],\"note\":\"پنل مجوز B30 — مدیریت آنلاین\",\"updated\":\"2026-12-09T20:04:06.761Z\"}",
+  "sig": "vtmxzUyiCwz2HbQSMY/2PHBQC09BBTZ+CW/FqB6eNe4cGUxp3guLPhQqbyr7TV32uJBDiTmyWucbQH2Epe7OKKfH6wLH7br42rGbYhCYBzXvc3Tjv1ZEWCUt1h9ehsFAvXl89JF4LySLl8IB2HpX2Ed4xp797meX4MrYLdp3EMDY6A+RJzt2hYb4r5SGoKVAB8TjVBJHSl37TP5o/FJaDd3Yg9O1+z1fBUjOUEGN7HO5U2YRHfjb/gdTHQI5DUZj4FDm/pd74RA0Fajk8rWEppZQpLj9qLIkxzCe2a6O+J1k+rSy5YoaZS0+InS5UMTY8rtgQepV9D7mTJAYeI8lTQ=="
 }
