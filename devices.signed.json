@@ -1,4 +1,4 @@
 {
-  "payload": "{\"devices\":[{\"added\":\"2026-12-12\",\"enabled\":true,\"exp\":\"3099-12-31\",\"hwid\":\"6525181105017694350\",\"max_intersections\":9000,\"name\":\"soheil\",\"plan\":\"unlimited\",\"type\":\"flash\"}],\"note\":\"پنل مجوز B30 — مدیریت آنلاین\",\"updated\":\"2026-12-12T13:16:00.001Z\"}",
-  "sig": "Kd+B288ai5jEsxJFHpC4UgCxalOQMypFk1VnsiJuriRMRAr9dP3lrfeC/3zNRXkKSq8BM+qzZaP0dEMLSlcwNk0wLseDY5yv3WKxHu2PoJfLfDser/r8iD0Iu4jhUSiV1ieoSMk2mo/KK9u3H1f1qL9kWw0wayFWI4pZfBOFb++lVcSjMDfw7ytRJVjZStkRJdaI7ZBBhzV68KVovn5hkstC21RELFO02Bi0/rm3kcHre9IyqHBritsIuJxommGuEIFDVkIhdxrnym3yIi8tQAhF68pOF6r64BzaiftDdmCZxh2ZvDC3HsO5pLsQcD4M6ROX5QqSggE12nV6YChN1Q=="
+  "payload": "{\"devices\":[{\"added\":\"2026-12-12\",\"enabled\":true,\"exp\":\"3099-12-31\",\"hwid\":\"6525181105017694350\",\"max_intersections\":9000,\"name\":\"T\",\"plan\":\"unlimited\",\"type\":\"flash\"}],\"note\":\"پنل مجوز B30 — مدیریت آنلاین\",\"updated\":\"2026-12-12T13:16:51.898Z\"}",
+  "sig": "GG4dWWWrRBNapDeNgMSodOuzv57KhF8hBhqA32WgGMN9O5pWvQ6c5tYksY6fYJ8KFKZO9ah8dOU1lsFsUama9wa9GLDNrETqBOA9QytO5ZUQNRk8z8kwr42LTeq0rf3QgOX+1p5rcrXuJIAckrKI4nkTwUlbRKpebK3Be0oeJM78w+ABUMTpwzDJUE66QcQFyJKVxNxPgGfclgcC1hpT7ZkV4VPfBCpCoSaL2q/CwIzKXVAhJG10s7w2/TpysRdGDt6o/+ecs9eK8ueDRXFkAm44Uwlz3sh/FTGJUU9LwXiLOGEs3wHFrYlK+DK1hgMXl2nEtUSVm3Ckk/5NDN/Dew=="
 }
