@@ -1,4 +1,4 @@
 {
-  "payload": "{\"devices\":[{\"enabled\":true,\"exp\":\"3000-12-31\",\"hwid\":\"FA1D-72E6-C659\",\"max_intersections\":100000,\"name\":\"SIM\"}],\"note\":\"پنل مجوز B30 — مدیریت آنلاین\",\"updated\":\"2026-12-09T20:15:38.043Z\"}",
-  "sig": "c9cyoXjNiF/BDskEQB0Jb7VUqGTR2jLWWMj3oc1gQTmN/DyHgkxIb//x3jFIpt5nC3Znqg62FbwYVQKvV0IjEwNdwZoI4+ucqnqwa6n2AAYtmnI0hCTOsgZ5SSkG9w8fnRIfAGyBCFbdD80VIxL1vxuPZs4Rg9LdZv6rNWtKjgfzuyyqpJyyYyOFWUXmweMqZVR/quA8XqoFOLhggLZJqmv3wmSX0DiemEvjIQ0fDenfuAA10xbaW0NBm7gDy5jXT1egO/oaQGW3YwZXdG1OlX+H+XUfCNjRsaBpQ7l4raBhrTlUoPp77gpNWmEm201OdbN3jcFhtLlsZ3UZMbay4g=="
+  "payload": "{\"devices\":[{\"enabled\":true,\"exp\":\"3000-12-31\",\"hwid\":\"FA1D-72E6-C659\",\"max_intersections\":100000,\"name\":\"SIM\"},{\"added\":\"2026-12-12\",\"enabled\":true,\"exp\":\"3099-12-31\",\"hwid\":\"6525181105017694350\",\"max_intersections\":9000,\"name\":\"soheil\",\"plan\":\"unlimited\",\"type\":\"flash\"}],\"note\":\"پنل مجوز B30 — مدیریت آنلاین\",\"updated\":\"2026-12-12T04:25:11Z\"}",
+  "sig": "tLO/UvoSjFbKRyKwGQpB7qLGhjHlBkJQQYxlL3zKK/8X1ZHQ3ti3Yj8iFax7CNUXkI9ksblPiyL7ycKkFjOSYEg4JDek1AcKKEY2EUZLPcATKhSyh2hUBSE6MgHJXqls9bXuNF2DrGzYkGklrO0RFwVmZmDjJXUV4WnwX9jm8ebv6seH6DSCuzOZ/kTfNCDoq+YL8UGo+VTQYwzCPdRLDdW6dDmkcULt9tTvKxjUqY7r0ibzz0GkMBf65b4VElld7Cvci4T8Rl6/SaP8PGT+2nZ7ogMqjbcM6/Uowr7LEsFttcdMkOmeBfrbStpPrKP04/yg63jEuVo9eVs5nUSfKA=="
 }
